@@ -180,6 +180,84 @@ Maalakhamaaravar Paadeedunnu
 Naadhanu Hallelooyya
 Maalakhamaaravar Paadeedunnu
 Naadhanu Hallelooyya`
+},
+  
+{
+  id: 4,
+  title: "വഴി തേടി തേടി",
+  englishTitle: "Vazhi Thedi Thedi",
+  category: "Christmas Song",
+  composer: "Unknown",
+  artist: "Unknown",
+  language: "ml",
+
+  lyrics: `വഴി തേടി തേടി
+കണ്ണു തളർന്നു
+കണ്ണീർ കടലായ്
+എന്റെ കരൾ ഉരുകി
+
+നട്ടുച്ച നേരത്തെ കുളിർ മഴയോ
+അന്തരംഗം ഉണർത്തുന്ന കുളിർ തെന്നല്ലോ
+
+മനംനൊന്തു പാടാം
+കൈ വണങ്ങീടാം
+നാം ഈ ലോക നാഥനെ
+തൊഴുതു ശാന്തി നേടാം
+
+വഴി തേടി തേടി`,
+
+  lyricsManglish: `Vazhi Thedi Thedi
+Kannnu Thalarnnu
+Kanneer Kadalaay
+Ente Karal Uruki
+
+Nattucha Nerathe Kulir Mazhayo
+Antharangam Unarthunna Kulir Thennallo
+
+Manam Nonthu Paadaam
+Kai Vanangeedaam
+Naam Ee Loka Naadhane
+Thozhuthu Shaanthi Nedaam
+
+Vazhi Thedi Thedi`
+},
+  
+{
+  id: 5,
+  title: "ഗബ്രിയേലിന്റെ ദർശന സാഫല്യമായി",
+  englishTitle: "Gabrielinte Darshana Saaphalyamaayi",
+  category: "Christmas Song",
+  composer: "Unknown",
+  artist: "Unknown",
+  language: "ml",
+
+  lyrics: `ഗബ്രിയേലിന്റെ ദർശനസാഫല്യമായ്
+സർവ്വലോകർക്കും നന്മയേകും കാരുണ്യമായ്
+ബെത്ലഹേമിന്റെ മാറിലോരോമൽ
+ഉണ്ണി പിറന്നല്ലോ
+
+വിണ്ണിൽ താരകൾ പുഞ്ചിരി തൂകി
+മണ്ണിൽ ഗ്ലോറിയാ നാദങ്ങൾ പാടി
+
+അവൻ പിള്ളക്കച്ച അണിഞ്ഞിട്ട്
+കണ്ണും മിഴി തുറന്നിട്ട്
+കുഞ്ഞിക്കാലിട്ടടിക്കുകയായ്
+
+എങ്ങും ആഘോഷം ഉണരുകയായ്`,
+
+  lyricsManglish: `Gabrielinte Darshana Saaphalyamaay
+Sarvv lokarkkum Nanmayekum Kaarunyamaay
+Bethlaheminte Maariloromal
+Unni Pirannallo
+
+Vinnil Thaarakal Punchiri Thooki
+Mannil Glorya Naadangal Paadi
+
+Avan Pillakkacha Aninjittu
+Kannum Mizhi Thurannittu
+Kunjikkaalittadikkukayaay
+
+Engum Aaghosham Unarukayaay`
 }
 ];
 
