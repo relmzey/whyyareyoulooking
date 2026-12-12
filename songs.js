@@ -131,55 +131,55 @@ Melle Raavil Paadi Sthuthikkaam (2) Kannum Kannum`
   artist: "Unknown",
   language: "ml",
 
-  lyrics: `തൂമഞ്ഞു തൂകും ബേത്ലഹേമിൽ
-ഒരു ശിശു ജാതനായി
-തൂമഞ്ഞു തൂകും ബേത്ലഹേമിൽ
-ഒരു ശിശു ജാതനായി
+  lyrics: `തൂ മഞ്ഞു തൂകും 
+ബേത്ലഹേമിൽ ഒരു ശിശു ജാതനായി
+തൂ മഞ്ഞു തൂകും 
+ബേത്ലഹേമിൽ ഒരു ശിശു ജാതനായി
 
-മാലാഖമാർ അവർ പാടീടുന്നു
-നാഥനു ഹല്ലേലൂയാ
-മാലാഖമാർ അവർ പാടീടുന്നു
-നാഥനു ഹല്ലേലൂയാ
+മാലാഖമാരവർ പാടീടുന്നു
+നാഥനു ഹല്ലേലൂയ്യ
+മാലാഖമാരവർ പാടീടുന്നു
+നാഥനു ഹല്ലേലൂയ്യ
 
-താരകം വഴികാട്ടി നിന്നിടുന്നു
-രാജാക്കന്മാർ അവരെത്തിടുന്നു
-താരകം വഴികാട്ടി നിന്നിടുന്നു
-രാജാക്കന്മാർ അവരെത്തിടുന്നു
+താരകം വഴികാട്ടി നിന്നീടുന്നു
+രാജാക്കന്മാർ അവർ എത്തിടുന്നു
+താരകം വഴികാട്ടി നിന്നീടുന്നു
+രാജാക്കന്മാർ അവർ എത്തിടുന്നു
 
 പുൽക്കൂട്ടിൽ ഉണ്ണിക്ക് കാഴ്ചകൾ നൽകി
-ആമോദമോടെ അവർ പോയിടുന്നു
+ആമോദമോടവർ പോയിടുന്നു
 പുൽക്കൂട്ടിൽ ഉണ്ണിക്ക് കാഴ്ചകൾ നൽകി
-ആമോദമോടെ അവർ പോയിടുന്നു
+ആമോദമോടവർ പോയിടുന്നു
 
-മാലാഖമാർ അവർ പാടീടുന്നു
-നാഥനു ഹല്ലേലൂയാ
-മാലാഖമാർ അവർ പാടീടുന്നു
-നാഥനു ഹല്ലേലൂയാ`,
+മാലാഖമാരവർ പാടീടുന്നു
+നാഥനു ഹല്ലേലൂയ്യ
+മാലാഖമാരവർ പാടീടുന്നു
+നാഥനു ഹല്ലേലൂയ്യ`,
 
-  lyricsManglish: `Thoomanju Thookum Bethlahemil
-Oru Shishu Jaathanayi
-Thoomanju Thookum Bethlahemil
-Oru Shishu Jaathanayi
+  lyricsManglish: `Thoo Manju Thookum
+Bethlahemil Oru Shishu Jaathanayi
+Thoo Manju Thookum
+Bethlahemil Oru Shishu Jaathanayi
 
-Maalakhamaar Avar Paadeedunnu
-Naadhanu Hallelujah
-Maalakhamaar Avar Paadeedunnu
-Naadhanu Hallelujah
+Maalakhamaaravar Paadeedunnu
+Naadhanu Hallelooyya
+Maalakhamaaravar Paadeedunnu
+Naadhanu Hallelooyya
 
-Thaarakam Vazhikaatti Ninnidunnu
-Raajaakkanmaar Avarethidunnu
-Thaarakam Vazhikaatti Ninnidunnu
-Raajaakkanmaar Avarethidunnu
+Thaarakam Vazhikaatti Ninneedunnu
+Raajaakkanmaar Avar Ethidunnu
+Thaarakam Vazhikaatti Ninneedunnu
+Raajaakkanmaar Avar Ethidunnu
 
 Pulkkoottil Unnikku Kaazhchakal Nalki
-Aamodhamode Avar Poyidunnu
+Aamodhamodavar Poyidunnu
 Pulkkoottil Unnikku Kaazhchakal Nalki
-Aamodhamode Avar Poyidunnu
+Aamodhamodavar Poyidunnu
 
-Maalakhamaar Avar Paadeedunnu
-Naadhanu Hallelujah
-Maalakhamaar Avar Paadeedunnu
-Naadhanu Hallelujah`
+Maalakhamaaravar Paadeedunnu
+Naadhanu Hallelooyya
+Maalakhamaaravar Paadeedunnu
+Naadhanu Hallelooyya`
 }
 ];
 
