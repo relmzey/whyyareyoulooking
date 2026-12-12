@@ -121,7 +121,66 @@ Kripayil Niranjirunnu
 
 Ithra Nalla Snehathe Thanna Nalla Naadhane
 Melle Raavil Paadi Sthuthikkaam (2) Kannum Kannum`
-  }
+  },
+  {
+  id: 3,
+  title: "തൂമഞ്ഞു തൂകും ബേത്ലഹേമിൽ",
+  englishTitle: "Thoomanju Thookum Bethlahemil",
+  category: "Christmas Song",
+  composer: "Unknown",
+  artist: "Unknown",
+  language: "ml",
+
+  lyrics: `തൂമഞ്ഞു തൂകും ബേത്ലഹേമിൽ
+ഒരു ശിശു ജാതനായി
+തൂമഞ്ഞു തൂകും ബേത്ലഹേമിൽ
+ഒരു ശിശു ജാതനായി
+
+മാലാഖമാർ അവർ പാടീടുന്നു
+നാഥനു ഹല്ലേലൂയാ
+മാലാഖമാർ അവർ പാടീടുന്നു
+നാഥനു ഹല്ലേലൂയാ
+
+താരകം വഴികാട്ടി നിന്നിടുന്നു
+രാജാക്കന്മാർ അവരെത്തിടുന്നു
+താരകം വഴികാട്ടി നിന്നിടുന്നു
+രാജാക്കന്മാർ അവരെത്തിടുന്നു
+
+പുൽക്കൂട്ടിൽ ഉണ്ണിക്ക് കാഴ്ചകൾ നൽകി
+ആമോദമോടെ അവർ പോയിടുന്നു
+പുൽക്കൂട്ടിൽ ഉണ്ണിക്ക് കാഴ്ചകൾ നൽകി
+ആമോദമോടെ അവർ പോയിടുന്നു
+
+മാലാഖമാർ അവർ പാടീടുന്നു
+നാഥനു ഹല്ലേലൂയാ
+മാലാഖമാർ അവർ പാടീടുന്നു
+നാഥനു ഹല്ലേലൂയാ`,
+
+  lyricsManglish: `Thoomanju Thookum Bethlahemil
+Oru Shishu Jaathanayi
+Thoomanju Thookum Bethlahemil
+Oru Shishu Jaathanayi
+
+Maalakhamaar Avar Paadeedunnu
+Naadhanu Hallelujah
+Maalakhamaar Avar Paadeedunnu
+Naadhanu Hallelujah
+
+Thaarakam Vazhikaatti Ninnidunnu
+Raajaakkanmaar Avarethidunnu
+Thaarakam Vazhikaatti Ninnidunnu
+Raajaakkanmaar Avarethidunnu
+
+Pulkkoottil Unnikku Kaazhchakal Nalki
+Aamodhamode Avar Poyidunnu
+Pulkkoottil Unnikku Kaazhchakal Nalki
+Aamodhamode Avar Poyidunnu
+
+Maalakhamaar Avar Paadeedunnu
+Naadhanu Hallelujah
+Maalakhamaar Avar Paadeedunnu
+Naadhanu Hallelujah`
+}
 ];
 
 export default songs;
