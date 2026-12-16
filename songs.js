@@ -239,9 +239,9 @@ Vazhi Thedi Thedi`
 വിണ്ണിൽ താരകൾ പുഞ്ചിരി തൂകി
 മണ്ണിൽ ഗ്ലോറിയാ നാദങ്ങൾ പാടി
 
-അവൻ പള്ളിക്കച്ച അണിഞ്ഞിട്ട്
-കണ്ണും മിഴി തുറന്നിട്ട്
-കുഞ്ഞിക്കാലിട്ടടിക്കുകയായ്
+അവന്‍ പള്ളിക്കച്ച അണിഞ്ഞിട്ട്
+കണ്ണും ചിമ്മി തുറന്നിട്ട്
+കുഞ്ഞി കാലിട്ടടിക്കുകയായ്
 
 എങ്ങും ആഘോഷം ഉണരുകയായ്`,
 
@@ -254,7 +254,7 @@ Vinnil Thaarakal Punchiri Thooki
 Mannil Glorya Naadangal Paadi
 
 Avan Pallikkacha Aninjittu
-Kannum Mizhi Thurannittu
+Kannum Chimmi Thurannittu
 Kunjikkaalittadikkukayaay
 
 Engum Aaghosham Unarukayaay`
