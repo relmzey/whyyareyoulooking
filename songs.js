@@ -258,7 +258,32 @@ Kannum Mizhi Thurannittu
 Kunjikkaalittadikkukayaay
 
 Engum Aaghosham Unarukayaay`
+},
+  
+{
+  id: 6,
+  title: "ദൈവം പിറക്കുന്നു",
+  englishTitle: "Daivam Pirakkunnu",
+  category: "Christmas Song",
+  composer: "Unknown",
+  artist: "Unknown",
+  language: "ml",
+  lyrics: `ഈ ഗാനം ഉടൻ വരുന്നു...`,
+  lyricsManglish: `Ee gaanam udan varunnu...`
+},
+
+{
+  id: 7,
+  title: "യഹൂദിയായിലെ ഒരു ഗ്രാമത്തിൽ",
+  englishTitle: "Yahoodiyayile Oru Gramathil",
+  category: "Christmas Song",
+  composer: "Unknown",
+  artist: "Unknown",
+  language: "ml",
+  lyrics: `ഈ ഗാനം ഉടൻ വരുന്നു...`,
+  lyricsManglish: `Ee gaanam udan varunnu...`
 }
+
 ];
 
 export default songs;
