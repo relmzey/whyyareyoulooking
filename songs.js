@@ -239,7 +239,7 @@ Vazhi Thedi Thedi`
 വിണ്ണിൽ താരകൾ പുഞ്ചിരി തൂകി
 മണ്ണിൽ ഗ്ലോറിയാ നാദങ്ങൾ പാടി
 
-അവൻ പിള്ളക്കച്ച അണിഞ്ഞിട്ട്
+അവൻ പള്ളിക്കച്ച അണിഞ്ഞിട്ട്
 കണ്ണും മിഴി തുറന്നിട്ട്
 കുഞ്ഞിക്കാലിട്ടടിക്കുകയായ്
 
@@ -253,7 +253,7 @@ Unni Pirannallo
 Vinnil Thaarakal Punchiri Thooki
 Mannil Glorya Naadangal Paadi
 
-Avan Pillakkacha Aninjittu
+Avan Pallikkacha Aninjittu
 Kannum Mizhi Thurannittu
 Kunjikkaalittadikkukayaay
 
