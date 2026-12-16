@@ -282,8 +282,77 @@ Engum Aaghosham Unarukayaay`
   language: "ml",
   lyrics: `ഈ ഗാനം ഉടൻ വരുന്നു...`,
   lyricsManglish: `Ee gaanam udan varunnu...`
-}
+},
+  
+{
+  id: 7,
+  title: "ഇസ്രായേലിൻ നാഥനായി",
+  englishTitle: "Israyelin Nadhanayi",
+  category: "Christmas Song",
+  composer: "Unknown",
+  artist: "Unknown",
+  language: "ml",
 
+  lyrics: `ഇസ്രായേലിൻ നാഥനായി വാഴുമേക ദൈവം
+സത്യജീവമാര്‍ഗ്ഗമാണു ദൈവം
+മര്‍ത്യനായി ഭൂമിയിൽ പിറന്നു സ്നേഹ ദൈവം
+നിത്യജീവനേകിടുന്നു ദൈവം
+
+ആബാ പിതാവേ ദൈവമേ..അവിടുത്തെ രാജ്യം വരേണമേ
+അങ്ങേ തിരുഹിതം ഭൂ‍മിയിൽ എന്നെന്നും നിറവേറീടേണമേ (2)
+(ഇസ്രയേലിൻ നാഥനായി)
+
+ചെങ്കടലിൽ നീ അന്നു പാത തെളിച്ചൂ
+മരുവിൽ മര്‍ത്യര്‍ക്കു മന്ന പൊഴിച്ചു (2)
+എരീവെയിലിൽ മേഘത്തണലായി
+ഇരുളിൽ സ്നേഹനാളമായ്
+സീനായ് മാമല മുകളിൽ നീ
+നീതിപ്രമാണങ്ങൾ പകര്‍ന്നേകി
+
+ആബാ പിതാവേ ദൈവമേ..அവിടുത്തെ രാജ്യം വരേണമേ
+അങ്ങേ തിരുഹിതം ഭൂ‍മിയിൽ എന്നെന്നും നിറവേറീടേണമേ (2)
+(ഇസ്രയേലിൻ നാഥനായി)
+
+മനുജനായ് ഭൂമിയിലവതരിച്ചൂ
+മഹിയിൽ ജീവൻ ബലി കഴിച്ചൂ
+തിരു നിണവും ദിവ്യ ഭോജ്യവുമായ്
+ഈ ഉലകത്തിൻ ജീവനായ്
+വഴിയും സത്യവുമായവനേ
+നിൻ തിരുനാമം വാഴ്ത്തുന്നു..(2)
+
+ആബാ പിതാവേ ദൈവമേ..അവിടുത്തെ രാജ്യം വരേണമേ
+അങ്ങേ തിരുഹിതം ഭൂ‍മിയിൽ എന്നെന്നും നിറവേറീടേണമേ (2)`,
+
+  lyricsManglish: `Israyelin Naadhanayi Vaazhumeeka Daivam
+Sathya Jeeva Maargamaanu Daivam
+Marthyanaayi Bhoomiyil Pirannu Sneha Daivam
+Nithya Jeevanekidunnu Daivam
+
+Aabaa Pithaave Daivame.. Avitathe Raajyam Varename
+Ange Thiruhitham Bhoomiyil Ennennum Niravereedename (2)
+(Israyelin Naadhanayi)
+
+Chenkadalil Nee Annu Paatha Thelichu
+Maruvil Marthyarkku Manna Pozhichu (2)
+Ereeveyilil Meghathanalayi
+Irulil Sneha Naalamaay
+Seenaay Maamala Mukalil Nee
+Neethi Pramaanangal Pakarnneki
+
+Aabaa Pithaave Daivame.. Avitathe Raajyam Varename
+Ange Thiruhitham Bhoomiyil Ennennum Niravereedename (2)
+(Israyelin Naadhanayi)
+
+Manujanaay Bhoomiyilavatharichu
+Mahiyil Jeevan Bali Kazhichu
+Thiru Ninavum Divya Bhojyavumaay
+Ee Ulakathin Jeevanaay
+Vazhiyum Sathyavumaayavane
+Nin Thirunaamam Vaazhthunnu.. (2)
+
+Aabaa Pithaave Daivame.. Avitathe Raajyam Varename
+Ange Thiruhitham Bhoomiyil Ennennum Niravereedename (2)`
+}
 ];
 
 export default songs;
