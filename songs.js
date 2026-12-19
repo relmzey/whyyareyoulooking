@@ -386,6 +386,61 @@ Nin Thirunaamam Vaazhthunnu.. (2)
 
 Aabaa Pithaave Daivame.. Avitathe Raajyam Varename
 Ange Thiruhitham Bhoomiyil Ennennum Niravereedename (2)`
+},
+  {
+  id: 9,
+  title: "പ്രവാചകൻ മാർ പാടി",
+  englishTitle: "Pravaachakanmaar Paadi",
+  category: "Christmas Song",
+  composer: "Unknown",
+  artist: "Unknown",
+  language: "ml",
+  lyrics: `പ്രവാചകൻ മാർ പാടി
+വരുന്നു പിന്നാലെ ഒരുവൻ
+മണ്ണും വിണ്ണും അടക്കി വാഴും
+വിശ്വവിധാതാവാണൊരുവൻ
+അദ്ധ്വാനിക്കുന്നവരെ ഭാരം ചുമക്കുന്നവരെ
+
+ഈ മണ്ണിൽ ഇനിയും ശാന്തി വിതക്കാൻ
+നാഥൻ്റെ കാലൊച്ച കേൾക്കുന്നു (2)
+
+പ്രവാചകൻ മാർ പാടി
+വരുന്നു പിന്നാലെ ഒരുവൻ
+മണ്ണും വിണ്ണും അടക്കി വാഴും
+വിശ്വവിധാതാവാണൊരുവൻ
+
+ആകാശത്തിൽ മാലാഖകളും
+താരകളും പാടി (2)
+ഈ മണ്ണിൽ ഇനിയും ശാന്തി വിതക്കാൻ
+നാഥൻ്റെ കാലൊച്ച കേൾക്കുന്നു (2)
+
+പ്രവാചകൻ മാർ പാടി
+വരുന്നു പിന്നാലെ ഒരുവൻ
+മണ്ണും വിണ്ണും അടക്കി വാഴും
+വിശ്വവിധാതാവാണൊരുവൻ`,
+  lyricsManglish: `Pravaachakanmaar Paadi
+Varunnu Pinnaale Oruvan
+Mannum Vinnum Adakki Vaazhum
+Vishwavidhaathaavaan Oruvan
+Adhwaanikkunnavare Bhaaram Chumakkunnavare
+
+Ee Mannil Iniyum Shaanthi Vithakkaan
+Naadhante Kaaloccha Kelkunnu (2)
+
+Pravaachakanmaar Paadi
+Varunnu Pinnaale Oruvan
+Mannum Vinnum Adakki Vaazhum
+Vishwavidhaathaavaan Oruvan
+
+Aakaashathil Maalaakhamaarum
+Thaarakalum Paadi (2)
+Ee Mannil Iniyum Shaanthi Vithakkaan
+Naadhante Kaaloccha Kelkunnu (2)
+
+Pravaachakanmaar Paadi
+Varunnu Pinnaale Oruvan
+Mannum Vinnum Adakki Vaazhum
+Vishwavidhaathaavaan Oruvan`
 }
 ];
 
