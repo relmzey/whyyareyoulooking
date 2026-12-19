@@ -227,8 +227,8 @@ Vazhi Thedi Thedi`
   title: "ഗബ്രിയേലിന്റെ ദർശന സാഫല്യമായി",
   englishTitle: "Gabrielinte Darshana Saaphalyamaayi",
   category: "Christmas Song",
-  composer: "Unknown",
-  artist: "Unknown",
+  composer: "Vishnu Vijay",
+artist: "Anthony Daasan, Vishnu Vijay",
   language: "ml",
 
   lyrics: `ഗബ്രിയേലിന്റെ ദർശനസാഫല്യമായ്
@@ -276,8 +276,8 @@ Engum Aaghosham Unarukayaay`
   title: "യഹൂദിയായിലെ ഒരു ഗ്രാമത്തിൽ",
   englishTitle: "Yahoodiyayile Oru Gramathil",
   category: "Christmas Song",
-  composer: "Unknown",
-  artist: "Unknown",
+  composer: "A. J. Joseph",
+artist: "K. J. Yesudas",
   language: "ml",
   lyrics: `യഹൂദിയായിലെ ഒരു ഗ്രാമത്തില്‍
 ഒരു ധനുമാസത്തിന്‍ കുളിരും രാവില്‍
@@ -323,8 +323,8 @@ Avar Kaalithozhuthil Kandu
   title: "ഇസ്രായേലിൻ നാഥനായി",
   englishTitle: "Israyelin Nadhanayi",
   category: "Christmas Song",
-  composer: "Unknown",
-  artist: "Unknown",
+  composer: "Peter Cheranalloor",
+artist: "K. G. Markose",
   language: "ml",
 
   lyrics: `ഇസ്രായേലിൻ നാഥനായി വാഴുമേക ദൈവം
