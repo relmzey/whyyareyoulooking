@@ -474,6 +474,55 @@ Athyunnathanaam Mahonnathan Piranna Shaantha Sundara Raathri
 
 Doothanmaarum Paadidunnu Aakaashathil Konukalil
 Rakshakanaam Naadhan Mannil Pirannoru Punya Raathri`
+},
+  {
+  id: 11,
+  title: "പുൽക്കുടിലിൽ കൽത്തൊട്ടിയിൽ",
+  englishTitle: "Pulkkudilil Kalthottilil",
+  category: "Christmas Song",
+  composer: "ശ്യാം",
+  artist: "കെ. ജെ. യേശുദാസ്",
+  language: "ml",
+  lyrics: `പുല്‍ക്കുടിലില്‍ കല്‍ത്തൊട്ടിയില്‍
+മറിയത്തിന്‍ പൊന്‍ മകനാ‍യി
+പണ്ടൊരു നാള്‍ ദൈവസുതന്‍
+പിറന്നതിന്‍ ഓര്‍മ്മ ദിനം. (2)
+
+പോരു മണ്ണിലെ ഇടയന്മാരെപാടൂ
+വിണ്ണിലെ മാലാഖകളേ
+പോരു മണ്ണിലെ ഇടയന്മാരെപാടൂ
+വിണ്ണിലെ മാലാഖകളേ. (2)
+പാടും തമ്പുരുവും കിന്നരവും താളവുമായി
+(പുൽക്കുടിലിൽ...)
+
+മെല്‍ഷ്യരും കാസ്പരുംബെത്തസറും
+വാഴ്ത്തുംരക്ഷകരില്‍
+രക്ഷകനാം മിശിഹാ പിറന്ന ദിനം (2)
+(പോരു മണ്ണിലെ...)
+
+ഭൂമിയില്‍ ദൈവമക്കള്‍നേടും സമാധാനം
+ഉന്നതിയില്‍ അത്യുന്നതിയില്‍ദൈവത്തിനു മഹത്വം (2)
+(പോരു മണ്ണിലെ...)`,
+  lyricsManglish: `Pulkkudilil Kalthottilil
+Mariyathin Pon Makanayi
+Pandoru Naal Daivasuthan
+Pirannathin Ormma Dinam (2)
+
+Poru Mannile Idayanmare Paadoo
+Vinnile Maalaakhakale
+Poru Mannile Idayanmare Paadoo
+Vinnile Maalaakhakale (2)
+Paadum Thampuruvum Kinnaravum Thaalavumaayi
+(Pulkkudilil...)
+
+Melshyarum Kasparum Bethas arum
+Vaazhthum Rakshakaril
+Rakshakanaam Mishihaa Piranna Dinam (2)
+(Poru Mannile...)
+
+Bhoomiyil Daivamakkal Nedum Samaadhaanam
+Unnathiyil Athyunnathiyil Daivathinu Mahathwam (2)
+(Poru Mannile...)`
 }
 ];
 
