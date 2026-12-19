@@ -271,8 +271,7 @@ Engum Aaghosham Unarukayaay`
   lyrics: `ഈ ഗാനം ഉടൻ വരുന്നു...`,
   lyricsManglish: `Ee gaanam udan varunnu...`
 },
-
-{
+  {
   id: 7,
   title: "യഹൂദിയായിലെ ഒരു ഗ്രാമത്തിൽ",
   englishTitle: "Yahoodiyayile Oru Gramathil",
@@ -280,10 +279,45 @@ Engum Aaghosham Unarukayaay`
   composer: "Unknown",
   artist: "Unknown",
   language: "ml",
-  lyrics: `ഈ ഗാനം ഉടൻ വരുന്നു...`,
-  lyricsManglish: `Ee gaanam udan varunnu...`
+  lyrics: `യഹൂദിയായിലെ ഒരു ഗ്രാമത്തില്‍
+ഒരു ധനുമാസത്തിന്‍ കുളിരും രാവില്‍
+രാപാര്‍ത്തിരുന്നോരജപാലകര്‍
+ദേവനാദം കേട്ടു, ആമോദരായ്
+
+വര്‍ണ്ണരാജികള്‍ വിടരും വാനില്‍
+വെള്ളിമേഘങ്ങള്‍ ഒഴുകും രാവില്‍
+താരക രാജകുമാരിയോടൊത്തന്ന്
+തിങ്കള്‍ കല പാടി ഗ്ലോറിയാ
+അന്നു തിങ്കള്‍ കല പാടി ഗ്ലോറിയാ
+
+താരകം തന്നെ നോക്കീ ആട്ടിടയര്‍ നടന്നു
+താരകം തന്നെ നോക്കീ ആട്ടിടയര്‍ നടന്നു
+തേജസു മുന്നില്‍ക്കണ്ടു
+അവര്‍ ബത്ലഹേം തന്നില്‍ വന്നു.
+രാജാധിരാജന്റെ പൊന്‍ തിരുമേനി
+രാജാധിരാജന്റെ പൊന്‍ തിരുമേനി
+അവര്‍ കാലിത്തൊഴുത്തില്‍ കണ്ടു
+(വര്‍ണ്ണരാജികള്‍ വിടരും...)`,
+  lyricsManglish: `Yahoodiyayile Oru Graamathil
+Oru Dhanumaasathin Kulirum Raavil
+Raapaarthirunnor Ajapaalakar
+Devanaadam Kettu, Aamodaraay
+
+Varnnaraajikal Vidarum Vaanil
+Vellimeghangal Ozhukum Raavil
+Thaaraka Raajakumariyodothannu
+Thinkal Kala Paadi Glorya
+Annu Thinkal Kala Paadi Glorya
+
+Thaarakam Thanne Nokkee Aattidayar Nadannu
+Thaarakam Thanne Nokkee Aattidayar Nadannu
+Thejasu Munnilkkandu
+Avar Bethlahem Thannil Vannu.
+Raajaadhiraajante Pon Thirumeni
+Raajaadhiraajante Pon Thirumeni
+Avar Kaalithozhuthil Kandu
+(Varnnaraajikal Vidarum...)`
 },
-  
 {
   id: 8,
   title: "ഇസ്രായേലിൻ നാഥനായി",
