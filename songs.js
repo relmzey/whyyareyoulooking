@@ -1,7 +1,7 @@
 
 const songs = [
   {
-    id: 1,
+    id: 10,
     title: "മുത്തേ മുത്തേ മുത്തേ മുത്തേ",
     englishTitle: "Muthe Muthe Muthe Muthe",
     category: "Christmas Song",
@@ -441,6 +441,39 @@ Pravaachakanmaar Paadi
 Varunnu Pinnaale Oruvan
 Mannum Vinnum Adakki Vaazhum
 Vishwavidhaathaavaan Oruvan`
+},
+  {
+  id: 1,
+  title: "മഞ്ഞിൻ തുള്ളികൾ",
+  englishTitle: "Manjin Thullikal",
+  category: "Christmas Song",
+  composer: "Shinu Kalathattu Granthasala",
+  artist: "Shinu Kalathattu Granthasala",
+  language: "ml",
+  lyrics: `മഞ്ഞിൻ തുള്ളികൾ താലോലിക്കും ശാന്ത സുന്ദരരാത്രി
+വിണ്ണിൻ താരകം മണ്ണിൽ പിറന്നൊരു ശാന്തസുന്ദര രാത്രി
+
+കുന്നും ചരിവും താഴ്വരയും
+ഏറി വരുന്നോരാട്ടിടയർ
+ബേത്‌ലഹേമിൻ പുൽക്കൂടിലിൽ രാജാധിരാജന് കാഴ്ചയുമായി
+
+ഇടയൻമാരും താരകളും മാലാഖകളും പാടുന്നു
+അത്യുന്നതനാം മഹോന്നതൻ പിറന്ന ശാന്തസുന്ദര രാത്രി
+
+ദൂതന്മാരും പാടിടുന്നു ആകാശത്തിൽ കോണുകളിൽ
+രക്ഷകനാം നാഥൻ മണ്ണിൽ പിറന്നൊരു പുണ്യ രാത്രി`,
+  lyricsManglish: `Manjin Thullikal Thaalolikkum Shaantha Sundara Raathri
+Vinnin Thaarakam Mannil Pirannoru Shaantha Sundara Raathri
+
+Kunnnum Charivum Thaazhvarayum
+Eri Varunnoraattidayar
+Bethlahemin Pulkkoodilil Raajaadhiraajanu Kaazhchayumaayi
+
+Idayanmaarum Thaarakalum Maalaakhamaarum Paadunnu
+Athyunnathanaam Mahonnathan Piranna Shaantha Sundara Raathri
+
+Doothanmaarum Paadidunnu Aakaashathil Konukalil
+Rakshakanaam Naadhan Mannil Pirannoru Punya Raathri`
 }
 ];
 
