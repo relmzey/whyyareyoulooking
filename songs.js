@@ -523,7 +523,17 @@ Rakshakanaam Mishihaa Piranna Dinam (2)
 Bhoomiyil Daivamakkal Nedum Samaadhaanam
 Unnathiyil Athyunnathiyil Daivathinu Mahathwam (2)
 (Poru Mannile...)`
-}
+},
+  {
+  id: 12,
+  title: "പള്ളി മേടയിൽ",
+  englishTitle: "Palli Medayil",
+  category: "Christmas Song",
+  composer: "Titus Mathew",
+  artist: "D Voice",
+  language: "ml",
+  image: "https://raw.githubusercontent.com/relmzey/whyyareyoulooking/refs/heads/main/IMG-20261216-WA0060.jpg"
+  }
 ];
 
 export default songs;
