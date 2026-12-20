@@ -72,7 +72,7 @@ Muthe Muthe`
   },
 
   {
-    id: 2,
+    id: 13,
     title: "കണ്ണും കണ്ണും കാത്തിരുന്നു",
     englishTitle: "Kannum Kannum Kathirunnu",
     category: "Christmas Song",
@@ -533,7 +533,50 @@ Unnathiyil Athyunnathiyil Daivathinu Mahathwam (2)
   artist: "D Voice",
   language: "ml",
   image: "https://raw.githubusercontent.com/relmzey/whyyareyoulooking/refs/heads/main/IMG-20261216-WA0060.jpg"
-  }
+  },
+  {
+  id: 2,
+  title: "കണ്ണുചിമ്മും താരകങ്ങൾ",
+  englishTitle: "Kannu Chimmum Thaarakangal",
+  category: "Christmas Song",
+  composer: "ഷിനു കളത്തട്ട് ഗ്രന്ഥശാല",
+  artist: "ഷിനു കളത്തട്ട് ഗ്രന്ഥശാല",
+  language: "ml",
+  lyrics: `കണ്ണുചിമ്മും താരകങ്ങൾ എത്തിടുന്നു.
+ബേതലഹേമിൻ പുൽക്കൂടിലിൽ എത്തിടുന്നു.
+രാജാക്കന്മാർ അവർ കാഴ്ച്ചയുമായ്
+ദേവാധി ദേവനെ വണങ്ങീടുവാൻ (കണ്ണ്ചിമ്മും )
+
+ബേതലഹേമിൻ പുൽകുടിലിൽ
+രാജാധിരാജൻ പിറന്നുവല്ലോ
+സ്നേഹത്തിൻ നാഥനെ കാണുവാനായി
+ഇടയന്മാർ അവർ എത്തിടുന്നു. (കണ്ണ് ചിമ്മും )
+
+ദാവീദിൻ പുത്രനാം യേശുനാഥൻ
+പാരിന്റെ പുണ്യമായിവന്ന നാഥൻ
+തപ്പു താള മേളമോടെ വാഴ്ത്തിടാം
+ഈരാവിൽ നാഥനായി പാടീടാം (കണ്ണ് ചിമ്മും )
+
+രചന:
+ഷിനു കളത്തട്ട് ഗ്രന്ഥശാല`,
+  lyricsManglish: `Kannu Chimmum Thaarakangal Ethidunnu.
+Bethlahemin Pulkkoodilil Ethidunnu.
+Raajaakkanmaar Avar Kaazhchayumaay
+Devaadhi Devane Vanangeeduvaan (Kannu Chimmum)
+
+Bethlahemin Pulkkudilil
+Raajaadhiraajan Pirannuvallo
+Snehathin Naadhane Kaanuvaanaayi
+Idayanmaar Avar Ethidunnu. (Kannu Chimmum)
+
+Daaveedin Puthranaam Yeshu Naadhan
+Paarinte Punyamaayivanna Naadhan
+Thappu Thaala Melamode Vaazhthidaam
+Eeraavil Naadhanaayi Paadeedam (Kannu Chimmum)
+
+Rachana:
+Shinu Kalathattu Granthashala`
+}
 ];
 
 export default songs;
