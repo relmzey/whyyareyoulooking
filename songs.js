@@ -443,7 +443,7 @@ Mannum Vinnum Adakki Vaazhum
 Vishwavidhaathaavaan Oruvan`
 },
   {
-  id: 1,
+  id: 14,
   title: "മഞ്ഞിൻ തുള്ളികൾ",
   englishTitle: "Manjin Thullikal",
   category: "Christmas Song",
@@ -535,7 +535,7 @@ Unnathiyil Athyunnathiyil Daivathinu Mahathwam (2)
   image: "https://raw.githubusercontent.com/relmzey/whyyareyoulooking/refs/heads/main/IMG-20261216-WA0060.jpg"
   },
   {
-  id: 2,
+  id: 1,
   title: "കണ്ണുചിമ്മും താരകങ്ങൾ",
   englishTitle: "Kannu Chimmum Thaarakangal",
   category: "Christmas Song",
@@ -576,6 +576,45 @@ Eeraavil Naadhanaayi Paadeedam (Kannu Chimmum)
 
 Rachana:
 Shinu Kalathattu Granthashala`
+},
+  {
+  id: 2,
+  title: "സ്വർഗ്ഗ വാതിൽ തുറന്നു",
+  englishTitle: "Swarga Vaathil Thurannu",
+  category: "Christmas Song",
+  composer: "Unknown",
+  artist: "Unknown",
+  language: "ml",
+  lyrics: `സ്വർഗ്ഗ വാതിൽ തുറന്നു മാലാഖമാർ
+സ്വർഗ്ഗ സങ്കീർത്തന ഗാനമാലകൾ
+പാടി കൈകൊട്ടി ആടി നൃത്തങ്ങളാൽ ഉണ്ണിയേശുവേ വാഴ്ത്തി സമൂഹമായ്
+
+കാലിത്തൊഴിത്തിൽ കീറത്തുണിയിൽ
+ശ്രീയേശു ദേവൻ പിറന്നുവല്ലോ
+
+സ്വർഗ്ഗ നന്മ നിറഞ്ഞ മറിയമേ
+നിനക്കെന്നെന്നും സുത്തികൾ നേരുന്നു
+സർവ്വലേകത്തിൻ പാപങ്ങൾ പോക്കുവാൻ
+ഉണ്ണിയേശുവേ വാഴ്ത്തി സമൂഹമായ്
+
+സ്വർഗ്ഗ വാതിൽ തുറന്നു മാലാഖമാർ
+സ്വർഗ്ഗ സങ്കീർത്തന ഗാനമാലകൾ
+പാടി കൈകൊട്ടി ആടി നൃത്തങ്ങളാൽ ഉണ്ണിയേശുവേ വാഴ്ത്തി സമൂഹമായ്`,
+  lyricsManglish: `Swarga Vaathil Thurannu Maalaakhamaar
+Swarga Sankeerthana Gaanamaalakal
+Paadi Kaikotti Aadi Nriththangalaal Unniyeshuve Vaazhthi Samoohamaay
+
+Kaalithozhuthil Keerathuniyil
+Shreeyeshu Devan Pirannuvallo
+
+Swarga Nanma Niranja Mariyame
+Ninakkennennum Sthuthikal Nerunnu
+Sarvalokathin Paapangal Pokkuvaan
+Unniyeshuve Vaazhthi Samoohamaay
+
+Swarga Vaathil Thurannu Maalaakhamaar
+Swarga Sankeerthana Gaanamaalakal
+Paadi Kaikotti Aadi Nriththangalaal Unniyeshuve Vaazhthi Samoohamaay`
 }
 ];
 
